@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<meta id="metaThemeColor" name="theme-color" content="#faf6ef">
+<meta id="metaThemeColor" name="theme-color" content="#fbf8fb">
 
 <title>නවරස Products | වටලප්පන්, පුඩිං සහ අයිස් පැකට්</title>
 <meta name="description" content="නවරස Products — ආදරයෙන් සකස් කළ වටලප්පන්, කැරමල් පුඩිං, ජෙලි පුඩිං සහ අයිස් පැකට්. WhatsApp හරහා පහසුවෙන් ඇණවුම් කරන්න.">
@@ -31,7 +31,7 @@
 <meta property="og:image:alt" content="නවරස Products අතුරුපස එකතුව">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a1310'/%3E%3Cpath d='M6 21c0-5.5 4.5-10 10-10s10 4.5 10 10z' fill='%23d9a84e'/%3E%3Crect x='4' y='21' width='24' height='3.4' rx='1.7' fill='%23c2703d'/%3E%3Ccircle cx='16' cy='8' r='2' fill='%23d9a84e'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b1230'/%3E%3Cpath d='M6 21c0-5.5 4.5-10 10-10s10 4.5 10 10z' fill='%23e2b65c'/%3E%3Crect x='4' y='21' width='24' height='3.4' rx='1.7' fill='%23b0447a'/%3E%3Ccircle cx='16' cy='8' r='2' fill='%23e2b65c'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
@@ -49,7 +49,7 @@
     (!document.documentElement.hasAttribute("data-theme") &&
       window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
   var m = document.getElementById("metaThemeColor");
-  if(m) m.setAttribute("content", dark ? "#15110e" : "#faf6ef");
+  if(m) m.setAttribute("content", dark ? "#150f17" : "#fbf8fb");
 })();
 </script>
 
@@ -712,6 +712,53 @@ h1,h2,h3{margin:0}
   .card-media,.filter,.hbtn,.btn,.step{border:1px solid CanvasText}
 }
 </style>
+<style>
+:root{
+  --paper:#fbf8fb; --surface:#ffffff; --surface-2:#f4ecf2; --sunken:#f6eff4;
+  --ink:#221422; --ink-soft:#5d4b5c; --ink-faint:#7a6679;
+  --line:#eadfe8; --line-strong:#d8c7d5;
+  --amber:#862b59; --amber-vivid:#b0447a; --gold:#e2b65c; --gold-soft:#f6e7bd; --on-amber:#ffffff;
+  --deep:#2b1230; --deep-2:#3d1c43; --on-deep:#fbf3f8; --on-deep-soft:#d3bdd0;
+  --deep-line:rgba(251,243,248,.17); --deep-fill:rgba(251,243,248,.07);
+  --badge:#862b59; --ring:#862b59; --grain:.015;
+  --sh-1:0 1px 2px rgba(43,18,48,.05), 0 2px 8px rgba(43,18,48,.05);
+  --sh-2:0 2px 4px rgba(43,18,48,.05), 0 10px 28px rgba(43,18,48,.10);
+  --sh-3:0 4px 10px rgba(43,18,48,.07), 0 24px 60px rgba(43,18,48,.16);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#150f17; --surface:#1f1722; --surface-2:#2b2030; --sunken:#100b12;
+    --ink:#f6eef5; --ink-soft:#c3adc1; --ink-faint:#a08a9e;
+    --line:#35283a; --line-strong:#4d3a52;
+    --amber:#e893bc; --amber-vivid:#c8608f; --gold:#e8c478; --gold-soft:#3a2c1c; --on-amber:#1d0b15;
+    --deep:#0e0810; --deep-2:#1c1020; --on-deep:#f6eef5; --on-deep-soft:#c3adc1;
+    --badge:#e893bc; --on-badge:#1d0b15; --ring:#e893bc;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#150f17; --surface:#1f1722; --surface-2:#2b2030; --sunken:#100b12;
+  --ink:#f6eef5; --ink-soft:#c3adc1; --ink-faint:#a08a9e;
+  --line:#35283a; --line-strong:#4d3a52;
+  --amber:#e893bc; --amber-vivid:#c8608f; --gold:#e8c478; --gold-soft:#3a2c1c; --on-amber:#1d0b15;
+  --deep:#0e0810; --deep-2:#1c1020; --on-deep:#f6eef5; --on-deep-soft:#c3adc1;
+  --badge:#e893bc; --on-badge:#1d0b15; --ring:#e893bc;
+}
+.hero::before{
+  background:
+    radial-gradient(72% 90% at 80% 28%, rgba(176,68,122,.32), transparent 62%),
+    radial-gradient(60% 80% at 2% 95%, rgba(226,182,92,.12), transparent 60%);
+}
+
+/* New sections */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.info-card{padding:28px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh-1)}
+.info-card h3{font-family:'Abhaya Libre',Georgia,serif;font-size:22px;margin-bottom:8px;color:var(--amber)}
+.info-card p{color:var(--ink-soft);font-size:14.5px}
+.faq{max-width:760px;margin-inline:auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin-top:10px;color:var(--ink-soft)}
+</style>
 </head>
 
 <body>
@@ -756,6 +803,7 @@ h1,h2,h3{margin:0}
       <a href="#home">මුල් පිටුව</a>
       <a href="#products">නිෂ්පාදන</a>
       <a href="#story">අප ගැන</a>
+      <a href="#events">විශේෂ ඇණවුම්</a>
       <a href="#order">ඇණවුම් කරන හැටි</a>
       <a href="#contact">අප අමතන්න</a>
     </nav>
@@ -892,8 +940,8 @@ h1,h2,h3{margin:0}
             <span class="card-tag">සිසිල්</span>
           </div>
           <div class="card-body">
-            <h3>අයිස් පැකට්</h3>
-            <p>උණුසුම් දවසක සිසිල් සතුටක් ගෙනෙන රසවත් තේරීම.</p>
+            <h3>අයිස් පැකට් බණ්ඩලය</h3>
+            <p>එක් බණ්ඩලයක අයිස් පැකට් 25ක්.</p>
             <div class="card-foot"><span class="price"></span><span class="slot"></span></div>
           </div>
         </article>
@@ -935,6 +983,21 @@ h1,h2,h3{margin:0}
     </div>
   </section>
 
+  <section class="section" id="events">
+    <div class="shell">
+      <div class="section-head center reveal">
+        <p class="label" lang="en">Special orders</p>
+        <h2 class="display">උත්සව සහ තොග ඇණවුම්</h2>
+        <p>වැඩි ප්‍රමාණයක් අවශ්‍යද? ලබාගත හැකි බව සහ මිල WhatsApp හරහා විමසන්න.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card reveal"><h3>පවුලේ උත්සව</h3><p>උපන්දින, එකතුවීම් සහ පුංචි සැමරුම් සඳහා.</p></article>
+        <article class="info-card reveal"><h3>කාර්යාල සංග්‍රහ</h3><p>කාර්යාලයේ විශේෂ දවසක් සඳහා අතුරුපස.</p></article>
+        <article class="info-card reveal"><h3>කඩ සඳහා තොග</h3><p>ජෙලි පුඩිං කප් එකක් තොග මිල රු. 100 · විකිණිය යුතු මිල රු. 120.</p></article>
+      </div>
+    </div>
+  </section>
+
   <section class="section process" id="order">
     <div class="shell">
       <div class="section-head center reveal">
@@ -944,9 +1007,23 @@ h1,h2,h3{margin:0}
       </div>
       <div class="steps">
         <article class="step reveal"><h3>නිෂ්පාදනය තෝරන්න</h3><p>ඔබ කැමති නිෂ්පාදන ඇණවුම් බෑගයට එක් කර අවශ්‍ය ප්‍රමාණය සකස් කරන්න.</p></article>
-        <article class="step reveal"><h3>ඔබේ විස්තර පුරවන්න</h3><p>නම, දුරකථන අංකය සහ ඔබේ ප්‍රදේශය ඇතුළත් කරන්න.</p></article>
+        <article class="step reveal"><h3>ඔබේ විස්තර පුරවන්න</h3><p>නම, ප්‍රදේශය සහ අවශ්‍ය දිනය ඇතුළත් කරන්න. ඇණවුම දින 3කට කලින් දෙන්න.</p></article>
         <article class="step reveal"><h3>WhatsApp හරහා යවන්න</h3><p>ඔබ කැමති WhatsApp අංකයට ඇණවුම යවා මිල සහ ලබාගැනීම තහවුරු කරගන්න.</p></article>
       </div>
+    </div>
+  </section>
+
+  <section class="section products" id="faq">
+    <div class="shell faq">
+      <div class="section-head center reveal">
+        <p class="label" lang="en">FAQ</p>
+        <h2 class="display">නිතර අසන ප්‍රශ්න</h2>
+      </div>
+      <details><summary>ඇණවුම් කරන්නේ කොහොමද?</summary><p>නිෂ්පාදන බෑගයට එක් කර, විස්තර පුරවා WhatsApp හරහා යවන්න.</p></details>
+      <details><summary>ඇණවුමක් කොච්චර කලින් දෙන්න ඕනද?</summary><p>අවම වශයෙන් දින 3කට කලින්.</p></details>
+      <details><summary>මිල කීයද?</summary><p>අයිස් පැකට් 25 බණ්ඩලයක් රු. 375යි. අනෙක් මිල ගණන් WhatsApp හරහා විමසන්න.</p></details>
+      <details><summary>Online payment තියෙනවද?</summary><p>නැහැ. මෙම වෙබ් අඩවියේ online payment පහසුකමක් නොමැත.</p></details>
+      <details><summary>Delivery තියෙනවද?</summary><p>Delivery / pickup විස්තර WhatsApp හරහා තහවුරු කරගන්න.</p></details>
     </div>
   </section>
 
@@ -1020,6 +1097,11 @@ h1,h2,h3{margin:0}
         <p class="err" id="eArea">කරුණාකර ඔබේ ප්‍රදේශය ඇතුළත් කරන්න.</p>
       </div>
       <div class="field">
+        <label for="cDate">අවශ්‍ය දිනය <span class="req" aria-hidden="true">*</span></label>
+        <input id="cDate" name="cDate" type="date" required aria-describedby="eDate">
+        <p class="err" id="eDate">දින 3කට පසු දිනයක් තෝරන්න.</p>
+      </div>
+      <div class="field">
         <label for="cTarget">WhatsApp අංකය තෝරන්න</label>
         <select id="cTarget" name="cTarget">
           <option value="94778077332">077 807 7332</option>
@@ -1028,7 +1110,7 @@ h1,h2,h3{margin:0}
       </div>
       <div class="field">
         <label for="cNotes">අමතර විස්තර</label>
-        <textarea id="cNotes" name="cNotes" maxlength="500" placeholder="ප්‍රමාණය, අවශ්‍ය දිනය හෝ වෙනත් විස්තර..."></textarea>
+        <textarea id="cNotes" name="cNotes" maxlength="500" placeholder="ප්‍රමාණය හෝ වෙනත් විස්තර..."></textarea>
       </div>
     </form>
   </div>
@@ -1075,7 +1157,7 @@ h1,h2,h3{margin:0}
     watalappan:{ name:"වටලප්පන්",     category:"සාම්ප්‍රදායික රස", price:null },
     caramel:   { name:"කැරමල් පුඩිං", category:"පුඩිං",            price:null },
     jelly:     { name:"ජෙලි පුඩිං",   category:"පුඩිං",            price:null },
-    ice:       { name:"අයිස් පැකට්",  category:"අයිස් පැකට්",      price:null }
+    ice:       { name:"අයිස් පැකට් (25 බණ්ඩලය)", category:"අයිස් පැකට්", price:375 }
   };
   const ASK = "මිල විමසන්න";
   const lkr = n => "රු. " + n.toLocaleString("en-LK");
@@ -1096,7 +1178,7 @@ h1,h2,h3{margin:0}
   const isDark = () => { const c = root.getAttribute("data-theme"); return c ? c === "dark" : sysDark.matches; };
   const syncTheme = () => {
     const d = isDark();
-    if (meta) meta.setAttribute("content", d ? "#15110e" : "#faf6ef");
+    if (meta) meta.setAttribute("content", d ? "#150f17" : "#fbf8fb");
     tBtn.setAttribute("aria-label", d ? "දීප්ත තේමාවට මාරු වන්න" : "අඳුරු තේමාවට මාරු වන්න");
     tBtn.title = d ? "Light mode" : "Dark mode";
   };
@@ -1314,13 +1396,22 @@ h1,h2,h3{margin:0}
   [["cName","eName"],["cArea","eArea"]].forEach(([i,e]) =>
     $(i).addEventListener("input", () => { if ($(i).value.trim()) mark($(i), e, false); }));
 
+  const minDate = () => {
+    const d = new Date(); d.setDate(d.getDate() + 3);
+    return [d.getFullYear(), d.getMonth()+1, d.getDate()].map(n => String(n).padStart(2,"0")).join("-");
+  };
+  $("cDate").min = minDate();
+  $("cDate").addEventListener("input", () => mark($("cDate"), "eDate", $("cDate").value < minDate()));
+
   form.addEventListener("submit", e => {
     e.preventDefault();
     if (cart.size === 0){ say("කරුණාකර මුලින් නිෂ්පාදනයක් තෝරන්න."); return; }
     const name = $("cName"), area = $("cArea");
     const nb = !name.value.trim(), ab = !area.value.trim();
     mark(name,"eName",nb); mark(area,"eArea",ab);
-    if (nb || ab){ (nb ? name : area).focus(); return; }
+    const date = $("cDate"), db = !date.value || date.value < minDate();
+    mark(date,"eDate",db);
+    if (nb || ab || db){ (nb ? name : ab ? area : date).focus(); return; }
 
     const phone = $("cPhone").value.trim(), notes = $("cNotes").value.trim(), to = $("cTarget").value;
     const lines = [
@@ -1337,6 +1428,7 @@ h1,h2,h3{margin:0}
       `නම: ${name.value.trim()}`,
       `දුරකථන අංකය: ${phone || "සඳහන් කර නැත"}`,
       `ප්‍රදේශය: ${area.value.trim()}`,
+      `අවශ්‍ය දිනය: ${date.value}`,
       `අමතර විස්තර: ${notes || "නැත"}`,
       "",
       "කරුණාකර මිල සහ ලබාගැනීමේ විස්තර දන්වන්න. ස්තූතියි!"
